@@ -3,8 +3,6 @@
 
 Davinci Resolve Video Editor  
 
-Creative Coder aka I don't like Math but I do like coding :D  
-
 Drinks Water and breaths Oxygen  
 
 
